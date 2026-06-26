@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paperbanana-dev"
+version = "0.1.0"
+description = "Python metadata and integration helper package for Paper Banana academic drawing workflows for https://paperbanana.dev"
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [{ name = "Paper Banana", email = "support@paperbanana.dev" }]
+keywords = ["paperbanana.dev", "metadata", "integration", "seo"]
+
+[project.urls]
+Homepage = "https://paperbanana.dev"
+Documentation = "https://paperbanana.dev/docs"
+Repository = "https://github.com/youram470-art/paperbanana-dev-python"
+Issues = "https://github.com/youram470-art/paperbanana-dev-python/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
